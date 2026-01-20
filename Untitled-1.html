@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: sans-serif;
+        font-size: 16px;
+      }
+
+      .header {
+        display: flex;
+        border: 1px solid gray;
+        justify-content: space-between;
+        align-items: center;
+        height: 62px;
+        background-color: #c0392b;
+        position: sticky;
+        top: 0;
+      }
+
+      .logo {
+        margin-left: 410px;
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 28px;
+      }
+
+      .navigation {
+        display: flex;
+        gap: 34.8px;
+        margin-right: 410px;
+      }
+
+      .nav-link {
+        text-decoration: none;
+        color: #ffffff;
+      }
+
+      .food {
+        margin: 60px 460px;
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .text {
+        margin-top: 107.19px;
+      }
+      h2 {
+        max-width: 441px;
+        font-weight: 700;
+        font-size: 37.7px;
+      }
+
+      .text p {
+        max-width: 345.81px;
+      }
+
+      .img img {
+        height: 365.38px;
+        width: 475px;
+      }
+
+      .food-list p {
+        text-align: center;
+        color: #c0392b;
+        font-weight: 700;
+        font-size: 24px;
+        margin-bottom: 41px;
+      }
+
+      .list-card {
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+      }
+
+      .card-item {
+        background-color: #fff9f5;
+        border-radius: 8px;
+      }
+
+      .card-item img {
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+      }
+
+      .footer {
+        background-color: #2c2c2c;
+        height: 78px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 50px;
+      }
+
+      .footer p {
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">PHỞ NHÀ</div>
+      <div class="navigation">
+        <a class="nav-link" href="">Trang chủ</a>
+        <a class="nav-link" href="">Thực đơn</a>
+        <a class="nav-link" href="">Liên hệ</a>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="food">
+        <div class="text">
+          <h2>Phở Ngon - Chuẩn Vị Hà Nội</h2>
+          <p>Nước dùng hầm từ xương bò tươi trong 10 tiếng</p>
+          <p>Thịt bò mềm, bánh phở dai ngon</p>
+          <p>Mở cửa từ 6h sáng mỗi ngày</p>
+        </div>
+        <div class="img">
+          <img src="./Bát phở.png" alt="Bát phở" />
+        </div>
+      </div>
+      <div class="food-list">
+        <p>Thực Đơn</p>
+        <div class="list-card">
+          <div class="card-item">
+            <img src="./Background+Border.png" alt="" />
+          </div>
+          <div class="card-item">
+            <img src="./Background+Border (1).png" alt="" />
+          </div>
+          <div class="card-item">
+            <img src="./Background+Border (2).png" alt="" />
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>Quán Phở Nhà • 123 Đường Giải Phóng, Hà Nội • 0904 123 456</p>
+    </footer>
+  </body>
+</html>
